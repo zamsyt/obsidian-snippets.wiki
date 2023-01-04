@@ -1,1 +1,3 @@
-Welcome to the obsidian-snippets wiki!
+# Wiki: Obsidian snippets by Zamsyt
+
+[[Custom page preview]]
