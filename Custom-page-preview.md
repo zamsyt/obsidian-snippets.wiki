@@ -1,6 +1,3 @@
-
-# Custom page preview
-
 [Custom page preview.css](<../blob/main/Custom page preview.css>)
 
 Add custom Wikipedia style previews to notes. Format example:
