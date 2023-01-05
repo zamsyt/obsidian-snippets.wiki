@@ -11,4 +11,4 @@ Add custom Wikipedia style previews to notes. Format example:
 
 ### Known issues
 
-- scrolling is disabled even in previews for pages without custom previews
+- preview scrolling is disabled even when there's no custom preview
