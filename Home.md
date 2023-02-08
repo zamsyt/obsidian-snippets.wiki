@@ -4,4 +4,6 @@
 
 [[Enable dark mode printing]]
 
+[[Force light mode printing]]
+
 [[Note color scheme]]
