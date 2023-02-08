@@ -2,4 +2,6 @@
 
 [[Custom page preview]]
 
+[[Enable dark mode printing]]
+
 [[Note color scheme]]
