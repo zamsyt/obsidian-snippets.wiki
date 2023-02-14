@@ -1,6 +1,6 @@
 [Easy multi-column notes.css](<../blob/dev/Easy%20multi-column%20notes.css>)
 
-**Note:** (as of v0.1) Reading view support requires [Contextual Typography](https://github.com/mgmeyers/obsidian-contextual-typography)
+**Note:** (as of v0.2) Reading view support requires [Contextual Typography](https://github.com/mgmeyers/obsidian-contextual-typography)
 
 Add columns to notes. Separate columns using two consecutive horizontal lines:
 ```md
