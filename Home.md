@@ -7,3 +7,7 @@
 [[Force light mode printing]]
 
 [[Note color scheme]]
+
+## Experimental snippets
+
+[[Easy multi-column notes]]
