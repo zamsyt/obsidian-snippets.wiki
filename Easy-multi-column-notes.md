@@ -2,7 +2,7 @@
 
 **Note:** (as of v0.1) Reading view support requires [Contextual Typography](https://github.com/mgmeyers/obsidian-contextual-typography)
 
-Add columns to notes using two consecutive horizontal lines:
+Add columns to notes. Separate columns using two consecutive horizontal lines:
 ```md
 First column
 
