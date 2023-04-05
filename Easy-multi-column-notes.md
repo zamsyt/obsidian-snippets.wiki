@@ -12,8 +12,12 @@ First column
 Second column
 ```
 
-Support for up to 5 columns by default (this can be changed using the `$max-columns` variable in the [scss source](<../blob/dev/src/multicol.scss>))
+Support for up to 6 columns by default (this can be changed using the `$max-columns` variable in the [scss source](<../blob/dev/src/multicol.scss>))
 
-## Known issues
+## Notes
+
+- Release v0.4 - Added support for multi-column embeds
+
+### Known issues
 
 - Notes spanning multiple pages do not work as expected
