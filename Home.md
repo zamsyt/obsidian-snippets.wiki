@@ -2,12 +2,10 @@
 
 [[Custom page preview]]
 
+[[Easy multi-column notes]]
+
 [[Enable dark mode printing]]
 
 [[Force light mode printing]]
 
 [[Note color scheme]]
-
-## Experimental snippets
-
-[[Easy multi-column notes]]
