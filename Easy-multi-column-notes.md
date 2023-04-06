@@ -14,6 +14,8 @@ Second column
 
 Support for up to 6 columns by default (this can be changed using the `$max-columns` variable in the [scss source](<../blob/main/src/multicol.scss>))
 
+https://user-images.githubusercontent.com/102934832/230377504-a1c40c6e-5f06-4cf0-b160-a88e9c83adb9.mp4
+
 ## Notes
 
 - Release v0.4 - Added support for multi-column embeds
