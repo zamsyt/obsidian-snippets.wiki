@@ -21,4 +21,4 @@ Support for up to 6 columns by default (this can be changed using the `$max-colu
 
 ### Known issues
 
-- Notes spanning multiple pages do not work as expected
+- Multi-column notes spanning multiple pages do not work as expected
