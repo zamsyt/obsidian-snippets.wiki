@@ -17,6 +17,7 @@ Support for up to 6 columns by default (this can be changed using the `$max-colu
 ## Notes
 
 - Release v0.4 - Added support for multi-column embeds
+- Release v0.5 - You can now add columns to callouts
 
 ### Known issues
 
