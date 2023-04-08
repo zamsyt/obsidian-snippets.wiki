@@ -25,4 +25,4 @@ https://user-images.githubusercontent.com/102934832/230377504-a1c40c6e-5f06-4cf0
 ### Known issues
 
 - Multi-column notes spanning multiple pages do not work as expected
-- Minimal theme: Columns don't work in reading view with "Readable line length" on. Here's a [patched version of the snippet](https://github.com/zamsyt/obsidian-snippets/blob/multicol/patch/issue-3/minimal-theme-fix/Easy%20multi-column%20notes.css) that fixes this issue
+- Minimal theme: Columns don't work in reading view with "Readable line length" on. Here's a [patched version of the snippet](https://github.com/zamsyt/obsidian-snippets/blob/multicol/patch/issue-3/minimal-theme-fix/Easy%20multi-column%20notes.css) that works with Minimal
