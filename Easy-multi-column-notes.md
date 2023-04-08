@@ -18,6 +18,7 @@ https://user-images.githubusercontent.com/102934832/230377504-a1c40c6e-5f06-4cf0
 
 ## Notes
 
+- Requires Obsidian installer v1.1.9+
 - Release v0.4 - Added support for multi-column embeds
 - Release v0.5 - You can now add columns to callouts
 
