@@ -9,3 +9,7 @@
 [[Force light mode printing]]
 
 [[Note color scheme]]
+
+## Experimental snippets
+
+[[Indent headings]]
