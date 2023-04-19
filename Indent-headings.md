@@ -14,6 +14,6 @@ NB: Increasing the variable makes the snippet bigger.
 ## First version
 **Warning:** This version is buggy
 
-This is the first version of the snippet (using a counter).
-
 [Indent headings (counter).css](<../blob/dev/Indent headings (counter).css>)
+
+This is the first version of the snippet (using a counter).
