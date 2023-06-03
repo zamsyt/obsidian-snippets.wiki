@@ -1,6 +1,6 @@
-~~[Enable dark mode printing.css](<../blob/main/Enable dark mode printing.css>)~~ **This snippet is broken as of Obsidian v1.2.7**
+**This snippet is broken in Obsidian v1.2.7+. Use [[Dark PDF export]] instead**
 
-**New alternative that should work in Obsidian v1.2.7+:** [Force dark PDF export.css](<../blob/feature/dark-pdf-export/Force dark PDF export.css>)
+~~[Enable dark mode printing.css](<../blob/main/Enable dark mode printing.css>)~~
 
 Create dark pdf export when dark mode is enabled
 
