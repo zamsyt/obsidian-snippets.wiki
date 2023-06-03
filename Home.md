@@ -2,12 +2,14 @@
 
 [[Custom page preview]]
 
+[[Dark PDF export]]
+
 [[Easy multi-column notes]]
-
-[[Enable dark mode printing]]
-
-[[Force light mode printing]]
 
 [[Indent headings]]
 
 [[Note color scheme]]
+
+## Archived snippets
+
+[[Force light mode printing]]
