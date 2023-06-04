@@ -1,4 +1,4 @@
-[Dark PDF export.css](<../blob/dev/Dark PDF export.css>)
+[Dark PDF export.css](<../blob/main/Dark PDF export.css>)
 
 Create dark PDF exports
 
