@@ -21,7 +21,7 @@ https://user-images.githubusercontent.com/102934832/230377504-a1c40c6e-5f06-4cf0
 - Requires Obsidian installer v1.1.9+
 - Release v0.4 - Added support for multi-column embeds
 - Release v0.5 - You can now add columns to callouts
-- Works in Live Preview and Reading view (Source mode is no longer affected in v0.5.4+)
+- Works in Live Preview natively, and in Reading view with the [Contextual Typography](https://github.com/mgmeyers/obsidian-contextual-typography) plugin installed (Source mode is no longer affected in v0.5.4+)
 
 ### Known issues
 
