@@ -11,6 +11,6 @@ NB: Increasing the variable makes the snippet bigger.
 ## Old version
 **Warning:** This version is buggy. Not recommended.
 
-[Indent headings (counter).css](<../blob/archive/Indent headings (counter).css>)
+[Indent headings (counter).css](<../blob/archive/archive/Indent headings (counter).css>)
 
 This was the first implementation of the snippet (using a counter).
