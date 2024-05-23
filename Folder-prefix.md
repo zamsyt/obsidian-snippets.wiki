@@ -1,6 +1,8 @@
 [Folder prefix.css](<../blob/main/Folder prefix.css>)
 
-The prefix is whatever is matched by the [`::first-letter`](https://developer.mozilla.org/en-US/docs/Web/CSS/::first-letter) pseudo-element:
+Add a hidden prefix to folder names, which can be used to manually rearrange the order of folders.
+
+The prefix is whatever is matched by the [`::first-letter`](https://developer.mozilla.org/en-US/docs/Web/CSS/::first-letter) pseudo-element.
 
 > **Punctuation that precedes or immediately follows the first letter is included in the match.** Punctuation includes any Unicode character defined in the open (Ps), close (Pe), initial quote (Pi), final quote (Pf), and other punctuation (Po) classes.
 
