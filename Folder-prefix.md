@@ -25,3 +25,7 @@ Prefixes with multiple "letters" are not supported:
 - ❌ `(001)`
 
 You can use [Style Settings](https://github.com/mgmeyers/obsidian-style-settings) to configure when the prefix is shown.
+
+## Changelog
+
+- v0.1.1 - Style the folder prefix in the breadcrumbs at the top of a note
